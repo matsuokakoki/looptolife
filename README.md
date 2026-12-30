@@ -1,5 +1,9 @@
 # Loop2Life website
 
+## 紹介動画
+
+https://github.com/user-attachments/assets/fe49f429-975d-4403-9842-cfcbb2355b85
+
 A static website presenting Loop2Life, a student initiative in Laos that aims to reuse plastic waste in ecobricks and school furniture while supporting environmental education. The site communicates the project and its goals; figures shown are targets, not verified outcomes.
 Loop2Lifeは、ラオスでプラスチック廃棄物をエコブリックと学校用家具に活かし、環境教育へつなげる学生企画です。このrepoは企画を英語で伝える**静的Webサイト**の実装です。
 
